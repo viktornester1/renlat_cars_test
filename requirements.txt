@@ -1,0 +1,2 @@
+python==3.11.3
+#pandas, openai, llama_index, chromadb, python-telegram-bot, python-dotenv
